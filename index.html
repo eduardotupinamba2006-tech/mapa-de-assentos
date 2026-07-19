@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de Assentos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🎬 Escolha seus assentos</h1>
+    <div class="screen">TELA</div>
+
+    <div class="seat-map" id="seat-map"></div>
+
+    <div class="legend">
+      <div><span class="seat available"></span> Disponível</div>
+      <div><span class="seat selected"></span> Selecionado</div>
+      <div><span class="seat occupied"></span> Ocupado</div>
+    </div>
+
+    <div class="summary">
+      <p>Assentos selecionados: <strong id="selected-list">Nenhum</strong></p>
+      <p>Total: <strong id="total-price">R$ 0,00</strong></p>
+      <button id="confirm-btn">Confirmar compra</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
